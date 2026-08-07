@@ -1,5 +1,5 @@
 # Alex Zhukovsky
-# AI TEST AUTOMATION ARCHITECT | AI AGENT ENGINEER | SDET | QA LEAD
+# AI Test Automation Architect | AI Agent Engineer | SDET | QA Lead
 ## Contact Information
 You can reach me at [LinkedIn](https://www.linkedin.com/in/alex-zhukovsky-utah/) or [GitHub](https://github.com/azhukovskygit) 
 
