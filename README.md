@@ -1,47 +1,62 @@
-# Alex Zhukovsky (Test Automation Architect)
+# Alex Zhukovsky
+# AI TEST AUTOMATION ARCHITECT | AI AGENT ENGINEER | SDET | QA LEAD
 ## Contact Information
 You can reach me at [LinkedIn](https://www.linkedin.com/in/alex-zhukovsky-utah/) or [GitHub](https://github.com/azhukovskygit) 
 
 ## About Me
-Test Automation Architect, SDET, Performance Engineer, and Quality Engineering Leader with 30+ years of experience designing enterprise automation frameworks, modernizing legacy test ecosystems, and integrating UI, API, Mobile, database, visual, client-side & server-side performance, and CI/CD automation. Proven record of building scalable automation solutions from the ground up, establishing quality gates, and leading technical transformation across the company, while training and mentoring local and global teams. 
+AI Test Automation Architect, AI Agent Engineer, SDET, Performance Engineer, and Quality Engineering Leader with 30+ years of experience designing enterprise automation frameworks, modernizing legacy test ecosystems, and integrating UI, API, mobile, database, visual, performance, and CI/CD automation. Proven record of building scalable automation solutions from the ground up, establishing quality gates, and leading technical transformation while training and mentoring local and global teams.
+
+Specialized in AI-assisted and agentic software testing using AI Prompt Engineering (Context, Constraints, Clarity), token-aware prompting, and generative AI to create and refine Test Plans, Test Cases, Test Strategy, automation code, diagnostics, and technical documentation. Hands-on with GitHub Copilot Ask and Agent Modes, Claude Code, Model Context Protocol (MCP) servers and tooling, GitHub Copilot custom and cloud Agents, n8n AI Agents, AI-driven API testing, TestRigor AI, and privacy-first offline LLM models for project-domain knowledge and sensitive engineering contexts.
+
+Deep expertise in Playwright, Selenium WebDriver, Cypress, Katalon, Robot Framework, QTP/UFT, and performance engineering with LoadRunner, Grafana k6, Gatling, NeoLoad, WebLoad, BlazeMeter, and JMeter. Proven record of accelerating release cadence, expanding automation coverage, improving product performance, reducing repeatable manual regression cycles, and automating products and workflows previously considered difficult or impractical to automate.
 
 ## Technical Expertise
 Automation Architecture: Enterprise framework design, framework modernization, Page Object Model, BDD, data-driven testing, reusable components, synchronization, parallel execution, reporting, and CI/CD quality gates
+
 Automation Platforms: Playwright, Selenium WebDriver, Cypress, Katalon Studio, Robot Framework, QTP/UFT, WinRunner, SilkTest, Rational TestStudio, and Empirix e-Tester
-AI-Assisted Quality Engineering: ChatGPT, GitHub Copilot, Claude Code, Cursor, CodeRabbit, Bugbot, Replit, Bolt, Applitools Visual AI, Launchable AI, and SeaLights
+
+AI & Agentic Quality Engineering: AI Prompt Engineering (Context, Constraints, Clarity), Tokens, ChatGPT, GitHub Copilot Ask/Agent Modes, GitHub Copilot custom and cloud Agents, Claude Code, Model Context Protocol (MCP) servers/tooling, n8n AI Agents, TestRigor AI, AI-driven Test Plan/Test Case/Test Strategy generation, AI-assisted API testing, offline/private LLM models, Cursor, CodeRabbit, Bugbot, Applitools Visual AI, Launchable AI, and SeaLights
+
 API and Database Testing: REST Assured, Postman, Newman, SoapUI, Fiddler, REST, SOAP, GraphQL, SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, Sybase, and DB2
+
 Performance Engineering: K6, Gatling, JMeter, LoadRunner, WebLoad, SilkPerformer, Empirix e-Load, client-side and server-side performance testing, load, stress, spike, soak, and scalability testing
+
 CI/CD and DevOps: Jenkins, GitHub, Bitbucket, Azure DevOps/TFS, AWS, Docker, Kubernetes, Ansible, Maven, Tomcat, Git, and SourceTree
+
 Programming and Test Frameworks: C#, Java, JavaScript, TypeScript, Python, Groovy, Ruby, SQL, VBScript, Gherkin, Cucumber, Reqnroll/SpecFlow, TestNG, NUnit, and xUnit
+
 Leadership and Delivery: Quality engineering strategy, framework governance, technical leadership, global team development, mentoring, hiring, Agile, Scrum, Kanban, SDLC, and STLC
 
 ## Professional Experience
 ECLINICAL SOLUTIONS LLC — Test Automation Architect
 January 2026 – August 2026 | Remote
+Note to Hiring Managers: My engagement with eClinical Solutions was project-based and focused on delivering complex test-automation modernization initiatives. I was hired to assess the company’s existing Selenium WebDriver automation framework, provide maturity score with road map forward, design and build new Selenium WebDriver automation framework along with the more capable Playwright automation framework from the ground up, present both frameworks with production-ready proof of concept making sure it is aligned with industry standards and meets company requirements. Once the modernization objectives were completed and both frameworks were accepted, the engagement concluded as the specialized work for which I had been hired was no longer required.
 
 •	Engaged to assess a large, mature Selenium WebDriver C# automation ecosystem and define a modernization strategy for improving framework stability, execution speed, scalability, maintainability, and test coverage.
 •	Designed and delivered a production-ready Playwright C# proof of concept demonstrating a modern replacement architecture for the company’s legacy Selenium WebDriver framework.
 •	Presented the Playwright framework, architectural approach, synchronization model, and Selenium-to-Playwright comparison to engineering and quality leadership, contributing to the company’s decision to adopt Playwright as its strategic automation platform.
-•	Architected a scalable .NET automation solution supporting UI, API, database, end-to-end, visual, and client-side performance testing through reusable framework components and centralized configuration.
-•	Implemented modern automation practices using Playwright, C#, XUnit, Reqnroll BDD, Page Object Model, dependency injection, automated reporting, screenshots, browser diagnostics, and parallel-execution capabilities.
+•	Architected a scalable .NET automation solution supporting UI, API, database, end-to-end, visual, and client-side performance testing, while applying AI Prompt Engineering (Context, Constraints, Clarity), token-aware prompting, and generative AI to create and refine Test Plans, Test Cases, Test Strategy, framework designs, and troubleshooting workflows.
+•	Implemented modern automation practices using Playwright, C#, XUnit, Reqnroll BDD, Page Object Model, dependency injection, automated reporting, diagnostics, and parallel execution; used GitHub Copilot Ask and Agent Modes and Agentic AI with Claude Code to accelerate code generation, refactoring, debugging, and framework modernization.
 •	Evaluated stability risks within a legacy Selenium regression suite containing more than 1,500 BDD scenarios and recommended improvements involving synchronization, test isolation, data management, infrastructure, reporting, and controlled parallel execution.
 •	Developed automated testing for complex clinical-data workflows within the existing Selenium WebDriver and Reqnroll framework, including UI behavior, data persistence, database validation, and reusable page-object components.
-•	Established framework standards and reusable patterns for synchronization, page verification, exception handling, diagnostics, test reporting, and maintainable automation design.
-•	Collaborated with global QA, development, functional, DevOps, and stakeholder teams to align automation architecture with product requirements, coding standards, CI/CD objectives, and long-term quality-engineering strategy.
+•	Designed and built AI Agent prototypes using Model Context Protocol (MCP) servers and MCP tooling, including GitHub Copilot custom and cloud Agents that could consume project context and support software-testing, framework, and engineering workflows.
+•	Provided AI-assisted DevOps solutions spanning CI/CD, Docker, and GitHub Actions; built n8n AI Agent workflows and AI-agent-assisted API testing approaches to automate test execution, diagnostics, orchestration, and engineering feedback loops.
+•	Evaluated TestRigor AI for natural-language test creation and used privacy-first offline LLM models to work with project-domain knowledge and sensitive testing context without requiring cloud-hosted model access.
 •	Provided technical leadership, code reviews, troubleshooting support, framework guidance, and hands-on training to help engineers adopt modern automation practices effectively.
+
 ARUP LABORATORIES — IT Software Developer in Test III
 December 2023 – December 2025 | Remote
 
 •	Selected for a newly created Test Automation Architect role to establish and lead automation across ARUP Laboratories’ Biocomputing Department.
-•	Designed and delivered a comprehensive Playwright JavaScript framework in three weeks, integrating Page Object Model, Cucumber BDD, API testing, SQL Server, MongoDB, Docker, GitHub, and multiple reporting solutions.
-•	Expanded the framework beyond UI testing to support API, database, end-to-end, and client-side performance validation within a unified automation architecture.
-•	Implemented automation across a broad portfolio of clinical and laboratory software products, including NGS.Web, RunQC, GraphQL, Caravel, Mutalyzer V3, Variant Table, Pedigree Filtering, Dashboard, Report Generator, and workflow applications.
+•	Designed and delivered a comprehensive Playwright JavaScript framework in three weeks, integrating Page Object Model, Cucumber BDD, API testing, SQL Server, MongoDB, Docker, GitHub, and multiple reporting solutions; used GitHub Copilot Ask/Agent Modes and Claude Code to accelerate implementation, refactoring, and troubleshooting.
+•	Expanded the framework beyond UI testing to support API, database, end-to-end, and client-side performance validation, applying AI Prompt Engineering (Context, Constraints, Clarity), token-aware prompting, and generative AI to produce and refine Test Plans, Test Cases, Test Strategy, automation designs, and technical documentation.
+•	Implemented automation across a broad portfolio of clinical and laboratory software products and explored Model Context Protocol (MCP) servers/tooling and AI Agents to provide domain-aware assistance for testing workflows, API validation, test data, debugging, and automation development.
 •	Independently automated more than 100 complex end-to-end scenarios previously considered unautomatable.
 •	Increased automation coverage from 0% to 90% and reduced regression execution from approximately two weeks of manual testing to one day.
 •	Enabled release cadence to increase from every two to four weeks to multiple deployments per week through faster and more reliable quality feedback.
-•	Created and delivered the internal Learn Playwright program, helping manual QA professionals transition into automation engineering roles.
-•	Led code reviews, one-on-one mentoring, framework coaching, hiring, and onboarding to improve automation consistency and team capability.
-•	Integrated browser console and page-error detection into test execution, uncovering numerous application and code-level defects.
+•	Created and delivered the internal Learn Playwright program and incorporated AI-assisted engineering practices, including GitHub Copilot and agentic workflows, to help QA professionals transition into automation engineering roles and work more efficiently.
+•	Built/prototyped n8n AI Agent workflows and AI-assisted API-testing patterns; evaluated natural-language test generation with TestRigor AI and privacy-first offline LLM models for handling project-domain context while reducing exposure of sensitive information to public cloud models.
+•	Designed AI-agent-assisted DevOps and automation workflows using GitHub Actions, Docker, and CI/CD pipelines to support test execution, diagnostics, reporting, and rapid quality feedback across engineering teams.
 •	Developed a client-side performance strategy using CDP Runtime Metrics, Navigation Timing, Resource Timing, Largest Contentful Paint, and Long Task APIs.
 •	Analyzed performance results and collaborated with QA, development, and product teams to identify bottlenecks and align automation with product requirements.
 
@@ -85,8 +100,6 @@ November 2019 – March 2020 | Onsite
 •	Created and delivered Katalon Studio training, performed code reviews, mentored engineers, and established framework-development standards.
 •	Partnered with QA, development, DevOps, and product stakeholders to investigate defects, report automation findings in Jira, and improve release quality.
 
-
-
 MARKETDIAL INC — Senior SDET
 May 2019 – October 2020 | Onsite 
 
@@ -128,6 +141,7 @@ July 2017 – December 2017 | Onsite
 •	Facilitated global automation forums to remove blockers, improve framework adoption, increase automation coverage, and strengthen CI/CD readiness across scrum teams.
 •	Performed Scrum Master responsibilities, including sprint planning, backlog grooming, technical coordination, and delivery oversight.
 •	Interviewed, hired, and trained automation engineers to expand organizational capability and support framework adoption.
+
 ADVANCEDMD SOFTWARE INC — QA Automation Engineer
 February 2015 – June 2017 | Onsite 
 
