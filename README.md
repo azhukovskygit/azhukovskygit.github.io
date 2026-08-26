@@ -3,19 +3,25 @@
 ## Contact Information
 You can reach me at [LinkedIn](https://www.linkedin.com/in/alex-zhukovsky-utah/) or [GitHub](https://github.com/azhukovskygit) 
 
-## About Me
+#PROFESSIONAL SUMMARY 
 AI Test Automation Architect, AI Agent Engineer, SDET, Performance Engineer, and Quality Engineering Leader with 30+ years of experience designing enterprise automation frameworks, modernizing legacy test ecosystems, and integrating UI, API, mobile, database, visual, performance, and CI/CD automation. Proven record of building scalable automation solutions from the ground up, establishing quality gates, and leading technical transformation while training and mentoring local and global teams.
 
 Specialized in AI-assisted and agentic software testing using AI Prompt Engineering (Context, Constraints, Clarity), token-aware prompting, and generative AI to create and refine Test Plans, Test Cases, Test Strategy, automation code, diagnostics, and technical documentation. Hands-on with GitHub Copilot Ask and Agent Modes, Claude Code, Model Context Protocol (MCP) servers and tooling, GitHub Copilot custom and cloud Agents, n8n AI Agents, AI-driven API testing, TestRigor AI, and privacy-first offline LLM models for project-domain knowledge and sensitive engineering contexts.
 
 Deep expertise in Playwright, Selenium WebDriver, Cypress, Katalon, Robot Framework, QTP/UFT, and performance engineering with LoadRunner, Grafana k6, Gatling, NeoLoad, WebLoad, BlazeMeter, and JMeter. Proven record of accelerating release cadence, expanding automation coverage, improving product performance, reducing repeatable manual regression cycles, and automating products and workflows previously considered difficult or impractical to automate.
 
-## Technical Expertise
-Automation Architecture: Enterprise framework design, framework modernization, Page Object Model, BDD, data-driven testing, reusable components, synchronization, parallel execution, reporting, and CI/CD quality gates
+TECHNICAL EXPERTISE
+Automation Architecture: Enterprise framework design, framework modernization, Page Object Model, BDD, data-driven testing, reusable components, synchronization, parallel execution, reporting, client-side performance, API validation and performance, databases, and CI/CD quality gates
 
 Automation Platforms: Playwright, Selenium WebDriver, Cypress, Katalon Studio, Robot Framework, QTP/UFT, WinRunner, SilkTest, Rational TestStudio, and Empirix e-Tester
 
-AI & Agentic Quality Engineering: AI Prompt Engineering (Context, Constraints, Clarity), Tokens, ChatGPT, GitHub Copilot Ask/Agent Modes, GitHub Copilot custom and cloud Agents, Claude Code, Model Context Protocol (MCP) servers/tooling, n8n AI Agents, TestRigor AI, AI-driven Test Plan/Test Case/Test Strategy generation, AI-assisted API testing, offline/private LLM models, Cursor, CodeRabbit, Bugbot, Applitools Visual AI, Launchable AI, and SeaLights
+AI & Agentic Quality Engineering: AI Prompt Engineering (Context, Constraints, Clarity), Tokens, ChatGPT, GitHub Copilot Ask/Agent Modes, GitHub Copilot custom and cloud Agents, Claude Code, Model Context Protocol (MCP) servers/tooling, n8n AI Agents, TestRigor AI, AI-driven Test Plan/Test Case/Test Strategy generation, AI-assisted API testing, offline/private LLM models, Cursor, CodeRabbit, Bugbot, Applitools Visual AI, Launchable AI, and Tricentis SeaLights
+
+Classic AI Chatbots: ChatGPT (Open AI), Claude (Anthropic), Gemini (Google), Grok (SpaceXAI), Perplexity (Perplexity AI), Microsoft Copilot (Microsoft)
+
+AI Code Assistants: GitHub Copilot (GitHub), Claude Code (Anthropic), Cursor (Anysphere), Amazon Q (Amazon), Cline (Cline Bot), Windsurf (Codeium), CodeRabbit (CodeRabbit)
+
+Specialized AI Tools: Playwright MCP (Microsoft), Chrome DevTools MCP (Google), NotebookLM (Google), n8n (n8n GmbH), qtrl ([qtrl]), Applitools Eyes (Applitools), Launchable AI (Launchable AI), Tricentis SeaLights (Tricentis), Testomat.io (Testomat), mabl (mabl Inc), testRigor (testRigor), TestSprite (TestSprite)
 
 API and Database Testing: REST Assured, Postman, Newman, SoapUI, Fiddler, REST, SOAP, GraphQL, SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, Sybase, and DB2
 
@@ -26,10 +32,13 @@ CI/CD and DevOps: Jenkins, GitHub, Bitbucket, Azure DevOps/TFS, AWS, Docker, Kub
 Programming and Test Frameworks: C#, Java, JavaScript, TypeScript, Python, Groovy, Ruby, SQL, VBScript, Gherkin, Cucumber, Reqnroll/SpecFlow, TestNG, NUnit, and xUnit
 
 Leadership and Delivery: Quality engineering strategy, framework governance, technical leadership, global team development, mentoring, hiring, Agile, Scrum, Kanban, SDLC, and STLC
+ 
+PROFESSIONAL EXPERIENCE
+Position: Test Automation Architect
+Company: ECLINICAL SOLUTIONS LLC
+Duration: January 2026 – August 2026
+Location: Mansfield, MA
 
-## Professional Experience
-ECLINICAL SOLUTIONS LLC — Test Automation Architect
-January 2026 – August 2026 | Remote
 Note to Hiring Managers: My engagement with eClinical Solutions was project-based and focused on delivering complex test-automation modernization initiatives. I was hired to assess the company’s existing Selenium WebDriver automation framework, provide maturity score with road map forward, design and build new Selenium WebDriver automation framework along with the more capable Playwright automation framework from the ground up, present both frameworks with production-ready proof of concept making sure it is aligned with industry standards and meets company requirements. Once the modernization objectives were completed and both frameworks were accepted, the engagement concluded as the specialized work for which I had been hired was no longer required.
 
 •	Engaged to assess a large, mature Selenium WebDriver C# automation ecosystem and define a modernization strategy for improving framework stability, execution speed, scalability, maintainability, and test coverage.
@@ -43,9 +52,10 @@ Note to Hiring Managers: My engagement with eClinical Solutions was project-base
 •	Provided AI-assisted DevOps solutions spanning CI/CD, Docker, and GitHub Actions; built n8n AI Agent workflows and AI-agent-assisted API testing approaches to automate test execution, diagnostics, orchestration, and engineering feedback loops.
 •	Evaluated TestRigor AI for natural-language test creation and used privacy-first offline LLM models to work with project-domain knowledge and sensitive testing context without requiring cloud-hosted model access.
 •	Provided technical leadership, code reviews, troubleshooting support, framework guidance, and hands-on training to help engineers adopt modern automation practices effectively.
-
-ARUP LABORATORIES — IT Software Developer in Test III
-December 2023 – December 2025 | Remote
+Position: IT Software Developer in Test III
+Company: ARUP LABORATORIES
+Duration: December 2023 – December 2025
+Location: Salt Lake City, UT
 
 •	Selected for a newly created Test Automation Architect role to establish and lead automation across ARUP Laboratories’ Biocomputing Department.
 •	Designed and delivered a comprehensive Playwright JavaScript framework in three weeks, integrating Page Object Model, Cucumber BDD, API testing, SQL Server, MongoDB, Docker, GitHub, and multiple reporting solutions; used GitHub Copilot Ask/Agent Modes and Claude Code to accelerate implementation, refactoring, and troubleshooting.
@@ -60,8 +70,10 @@ December 2023 – December 2025 | Remote
 •	Developed a client-side performance strategy using CDP Runtime Metrics, Navigation Timing, Resource Timing, Largest Contentful Paint, and Long Task APIs.
 •	Analyzed performance results and collaborated with QA, development, and product teams to identify bottlenecks and align automation with product requirements.
 
-IODINE SOFTWARE LLC — Principal SDET
-November 2022 – November 2023 | Remote
+Position: Principal SDET
+Company: IODINE SOFTWARE LLC
+Duration: November 2022 – November 2023
+Location: Austin, TX
 
 •	Assessed the organization’s QA automation capabilities and defined recommendations for expanding Cypress-based testing across multiple Iodine products.
 •	Led the high-priority Purge Utility initiative focused on reducing storage costs by validating removal of legacy patient data across a complex database environment.
@@ -74,8 +86,11 @@ November 2022 – November 2023 | Remote
 •	Promoted stronger software-testing practices by training QA teams on core testing principles, structured test design, automation strategy, and risk-based coverage.
 •	Interviewed and helped hire SDET candidates to strengthen the organization’s automation capability.
 
-DOTERRA INTENATIONAL — QA Automation Lead | IT Leadership
-April 2020 – November 2022 | Hybrid
+
+Position: QA Automation Lead Architect
+Company: DOTERRA INTENATIONAL
+Duration: April 2020 – November 2022
+Location: Pleasant Grove, UT
 
 •	Led enterprise test automation architecture and quality-engineering strategy across web, API, database, mobile, and native Windows applications.
 •	Designed and implemented scalable automation frameworks, methodologies, and tool integrations to support multiple products and engineering teams.
@@ -86,8 +101,10 @@ April 2020 – November 2022 | Hybrid
 •	Led automation research, proof-of-concept evaluations, and technology onboarding to modernize the organization’s quality-engineering capabilities.
 •	Interviewed, selected, and onboarded automation professionals to expand team capability and support enterprise automation initiatives.
 
-CLOUDAPP INC — Senior SDET
-November 2019 – March 2020 | Onsite 
+Position: Senior SDET
+Company: CLOUDAPP INC
+Duration: November 2019 – March 2020
+Location: Draper, UT
 
 •	Designed and implemented a scalable Selenium WebDriver automation framework using Katalon Studio to support web, API, mobile, desktop, and performance-testing needs.
 •	Integrated Cucumber BDD, Gherkin, and Page Object Model practices to improve test readability, reuse, maintainability, and business collaboration.
@@ -100,8 +117,10 @@ November 2019 – March 2020 | Onsite
 •	Created and delivered Katalon Studio training, performed code reviews, mentored engineers, and established framework-development standards.
 •	Partnered with QA, development, DevOps, and product stakeholders to investigate defects, report automation findings in Jira, and improve release quality.
 
-MARKETDIAL INC — Senior SDET
-May 2019 – October 2020 | Onsite 
+Position: Senior SDET
+Company: MARKETDIAL INC
+Duration: May 2019 – October 2020
+Location: Salt Lake City, UT
 
 •	Selected by company leadership to establish a modern test automation framework and CI/CD quality-validation process from the ground up.
 •	Designed and implemented a Cypress-based automation framework with Cucumber BDD, Gherkin, Page Object Model, and reusable data-driven architecture.
@@ -112,9 +131,10 @@ May 2019 – October 2020 | Onsite
 •	Created a JSON-driven automation solution that enabled QA, development, and sales teams to generate different store and customer scenarios through a single configurable data file.
 •	Improved release cadence from approximately every two to three weeks to weekly delivery by providing faster, broader, and more dependable quality feedback.
 •	Partnered with product, development, and QA stakeholders to align automation coverage with business-critical workflows and release priorities.
-
-COLLECTIVE MEDICAL — Senior SDET | Lead Release Engineer
-December 2017 – May 2019 | Onsite 
+Position: Lead SDET
+Company: COLLECTIVE MEDICAL
+Duration: December 2017 – May 2019
+Location: Cottonwood Heights, UT
 
 •	Analyzed existing development and QA processes and created a quality-improvement blueprint focused on stronger coding standards, automation, release discipline, and product reliability.
 •	Developed Gherkin-based test plans and scenarios for execution through the existing Java Selenium WebDriver and JBehave automation framework.
@@ -128,9 +148,10 @@ December 2017 – May 2019 | Onsite
 •	Evaluated WebLoad and defined performance-testing strategies by analyzing production usage and exception data to estimate load, stress, spike, and soak-test requirements.
 •	Supported release quality through automated regression, link validation, production-log analysis, and cross-functional collaboration with development and QA teams.
 •	Interviewed and helped hire new employees to strengthen the quality engineering organization.
-
-IVANTI — Lead QA Architect
-July 2017 – December 2017 | Onsite 
+Position: Lead QA Architect
+Company: IVANTI
+Duration: July 2017 – December 2017
+Location: South Jordan, UT
 
 •	Led automation strategy across 18 global teams, improving cross-team collaboration, standardizing engineering practices, and advancing adoption of a unified automation framework.
 •	Defined and promoted a Unified Test Automation Framework strategy to reduce the number of separate frameworks from 12 to one scalable, maintainable enterprise solution.
@@ -141,9 +162,10 @@ July 2017 – December 2017 | Onsite
 •	Facilitated global automation forums to remove blockers, improve framework adoption, increase automation coverage, and strengthen CI/CD readiness across scrum teams.
 •	Performed Scrum Master responsibilities, including sprint planning, backlog grooming, technical coordination, and delivery oversight.
 •	Interviewed, hired, and trained automation engineers to expand organizational capability and support framework adoption.
-
-ADVANCEDMD SOFTWARE INC — QA Automation Engineer
-February 2015 – June 2017 | Onsite 
+Position: QA Automation Engineer
+Company: ADVANCEDMD SOFTWARE INC
+Duration: February 2015 – June 2017
+Location: South Jordan, UT 
 
 •	Helped modernize the organization’s automation strategy by transitioning from Coded UI to Selenium WebDriver to support cross-browser testing and Angular-based applications.
 •	Enhanced and stabilized the existing automation framework through improved synchronization, reusable components, API-driven test setup and cleanup, and stronger diagnostic reporting.
@@ -157,9 +179,10 @@ February 2015 – June 2017 | Onsite
 •	Helped establish performance benchmarks across multiple products and contributed to the design and execution of load and performance testing.
 •	Configured and supported Microsoft Test Manager lab environments, test controllers, test agents, virtual machines, browsers, and VMware vSphere infrastructure for distributed automation execution.
 •	Produced automation documentation, reusable shared steps, and framework standards to improve consistency, maintainability, and team adoption.
-
-TOMAX COPRORATION — Lead QA Automation Engineer | Performance Engineer
-December 2013 – February 2015 | Onsite 
+Position: Lead QA Automation Engineer
+Company: TOMAX COPRORATION
+Duration: December 2013 – February 2015
+Location: Salt Lake City, UT
 
 •	Served on the QA Architecture Test Team, evaluating and implementing new automation and performance-testing technologies across multiple enterprise products.
 •	Designed and implemented a keyword-driven functional decomposition framework from the ground up using HP QuickTest Professional, supporting MM/SO, xPOS, IDM, and CXA applications.
@@ -174,10 +197,10 @@ December 2013 – February 2015 | Onsite
 •	Monitored server-side performance using JConsole, TSM/Zabbix, and Metric Viewer, analyzed results, and reported client- and server-side bottlenecks.
 •	Developed automated validation for WebSocket functionality and contributed to mobile QA strategy and tool evaluation for iOS applications.
 •	Authored test strategies and detailed test cases for mobile solutions including mStore, mPOS, Item Inquiry, and Receiving.
-
-UNIVERSITY OF UTAH — Advanced Medical Assistant
-March 2011 – December 2013 | Onsite
-January 2010 – February 2011 | EAGLE GATE COLLEGE | Medical Assisting Program (4.0 GPA)
+Position: Advanced Medical Assistant (Neurosurgery)
+Company: UNIVERSITY OF UTAH
+Duration: March 2011 – December 2013
+Location: South Jordan, UT
 
 •	Temporarily transitioned into healthcare to gain direct experience supporting clinical operations and patient-care environments.
 •	Recognized as a top-performing Advanced Medical Assistant for two consecutive years.
@@ -185,15 +208,18 @@ January 2010 – February 2011 | EAGLE GATE COLLEGE | Medical Assisting Program 
 •	Developed strong skills in accuracy, prioritization, cross-functional coordination, documentation, confidentiality, and working effectively in high-pressure environments.
 •	Collaborated with physicians, nurses, clinical staff, and patients while adapting quickly to the workflows and requirements of multiple specialties.
 
-U.S. DEPARTMENT OF VETERANS AFFAIRS — Technical Lead
-February  2009 – November 2009 | Onsite
+Position: Technical Lead
+Company: U.S. DEPARTMENT OF VETERANS AFFAIRS
+Duration: February  2009 – November 2009
+Location: Salt Lake City, UT
 
 •	Led a five-person performance testing team on a short-term engagement supporting high-volume government systems under a Level 2 security clearance.
 •	Designed and executed load, stress, and performance testing with LoadRunner, analyzed client- and server-side bottlenecks, and reported results to stakeholders. 
 •	Established performance-testing procedures, automated critical defect scenarios, and supported production release quality.
-
-FINANCIAL ENGINES INC — Senior QA Automation Engineer | Performance Engineer
-August  1999 – November 2008 | Onsite
+Position: Senior QA Automation and Performance Engineer
+Company: FINANCIAL ENGINES INC
+Duration: August  1999 – November 2008
+Location: Palo Alto, CA
 
 •	Led QA automation and performance-engineering initiatives across multiple financial software products, introducing tools and practices that reduced manual testing effort by approximately 75%.
 •	Developed and maintained more than 100 complex automated test suites containing over 3,000 scripts for functional, regression, compatibility, and production-release validation.
@@ -202,12 +228,18 @@ August  1999 – November 2008 | Onsite
 •	Achieved exceptionally low production exception rates in assigned areas, typically at or below 0.01%.
 •	Automated critical production defects and new product functionality to prevent regression and strengthen release confidence.
 •	Led and trained local and offshore QA teams, hired new employees, and helped improve automation adoption, productivity, and quality across the organization.
-
-## Education
+EDUCATION
 The Hebrew University of Jerusalem — B.S., Computer Science and Engineering
 Jerusalem, Israel | 1991–1995
 
-## Certifications & Professional Development
+RERERENCES
+Available upon request
+
+CITIZENSHIP
+US Citizen
+
+
+CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
 •	AI Prompt Engineering
 •	AI for Developers with GitHub Copilot, Cursor AI & ChatGPT
 •	AI Masterclass: ChatGPT, Claude & Generative AI
@@ -225,5 +257,4 @@ Jerusalem, Israel | 1991–1995
 •	CI/CD Engineering: Jenkins, Git, Maven, Docker, Ansible & Kubernetes
 •	Applitools Visual AI, Katalon Studio, Selenium Java & Git/GitHub Training
 
-## References
 Available upon request
